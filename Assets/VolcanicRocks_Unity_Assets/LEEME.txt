@@ -1,0 +1,32 @@
+ROCAS VOLCANICAS LOW POLY - UNITY
+
+Contenido:
+- Roca_Volcanica_Grande.prefab
+- Roca_Volcanica_Mediana.prefab
+- Roca_Volcanica_Pequena.prefab
+- Material_Basalto.mat
+- Basalto_Albedo.png
+- Modelos OBJ y archivos .meta
+
+INSTALACION:
+1. Cierra Unity o deja que termine de importar.
+2. Extrae la carpeta VolcanicRocks_Unity_Assets.
+3. Copia su contenido dentro de la carpeta Assets de tu proyecto Unity.
+4. Regresa a Unity y espera la importacion.
+5. Abre la carpeta y arrastra uno de los prefabs a la escena.
+6. Ajusta escala y posicion.
+
+COLISION:
+Cada prefab incluye Mesh Collider para que el personaje pueda chocar con la roca.
+Los colliders son no convexos; utiliza estas rocas como objetos estaticos del escenario.
+
+MATERIAL:
+El material incluido usa el shader Standard para facilitar compatibilidad inicial.
+Si tu proyecto URP lo muestra rosa o sin el aspecto esperado:
+Edit > Rendering > Materials > Convert Selected Built-in Materials to URP
+o usa la opcion de actualizar materiales del proyecto URP.
+Despues revisa Material_Basalto y confirma que use Universal Render Pipeline/Lit.
+
+RENDIMIENTO:
+Usa pocas rocas grandes y medianas; evita llenar toda la escena con colliders complejos.
+Para muchas rocas decorativas, considera quitar Mesh Collider o usar colliders simples.

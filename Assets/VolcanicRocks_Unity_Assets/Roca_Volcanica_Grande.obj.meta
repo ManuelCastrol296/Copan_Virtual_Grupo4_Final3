@@ -1,0 +1,57 @@
+fileFormatVersion: 2
+guid: 4f0be5814d174fd395b9bfe382f5693a
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects: {}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    importBlendShapes: 1
+    importVisibility: 1
+    importCameras: 1
+    importLights: 1
+    preserveHierarchy: 0
+    sortHierarchyByName: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    weldVertices: 1
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    importNormals: 0
+    importTangents: 3
+    normalSmoothingSource: 0
+    normalSmoothingAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    importAnimation: 0
+    humanDescription:
+      serializedVersion: 3
+      human: []
+      skeleton: []
+      handles: []
+      feet:
+        m_Left: {x: 0, y: 0, z: 0}
+        m_Right: {x: 0, y: 0, z: 0}
+      rootMotionBoneName:
+      hasTranslationDoF: 0
+      hasExtraRoot: 0
+      skeletonHasParents: 1
+      lastHumanDescriptionAvatarSource: {instanceID: 0}
+    animationType: 0
+    humanoidOversampling: 1
+    avatarSetup: 0
+    additionalBone: 0
+    userData:
+    assetBundleName:
+    assetBundleVariant:
